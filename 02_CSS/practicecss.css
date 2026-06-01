@@ -1,0 +1,41 @@
+*{
+    padding: o;
+    margin: 0;
+}
+#navbar{
+    height: 40px;
+    background-color: black;
+}
+#half{
+    color: orange;
+}
+#one{
+    color: white;
+}
+#two{
+    color: white;
+}
+#three{
+    color: white;
+}
+.space{
+    margin-right: 200px;
+}
+button{
+    background-color: orange;
+}
+#content{
+    height: 650px;
+}
+.contentbox{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    display: inline-block;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+

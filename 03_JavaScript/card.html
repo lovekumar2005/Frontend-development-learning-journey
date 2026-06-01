@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <style>
+        .card {
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            gap: 10px;
+            font-family: Arial, sans-serif;
+        }
+        .card input {
+            padding: 10px;
+            font-size: 16px;
+        }
+        .card input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .output {
+            margin-top: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .output img {
+            max-width: 100px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <form id="cardForm">
+            <input type="text" placeholder="Enter your name" id="name">
+            <input type="text" placeholder="Profile pic URL" id="profilePic">
+            <input type="text" placeholder="Occupation" id="occupation">
+            <input type="text" placeholder="Info.." id="info">
+            <input type="submit" value="Submit" id="submit">
+        </form>
+
+        <div class="output" id="output" style="display: none;">
+            <img id="outputImg" src="" alt="Profile Picture">
+            <h2 id="outputName"></h2>
+            <h4 id="outputOccupation"></h4>
+            <p id="outputInfo"></p>
+        </div>
+    </div>
+
+    <script>
+        let inputs = document.querySelectorAll("input");
+        document.getElementById("cardForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // Stop form from submitting
+
+            // Get values
+            const name = document.getElementById("name").value
+            const pic = document.getElementById("profilePic").value;
+            const occupation = document.getElementById("occupation").value;
+            const info = document.getElementById("info").value;
+
+            // Update the output section
+            document.getElementById("outputName").textContent = name;
+            document.getElementById("outputImg").src = pic;
+            document.getElementById("outputOccupation").textContent = occupation;
+            document.getElementById("outputInfo").textContent = info;
+
+            // Show the card
+            document.getElementById("output").style.display = "block";
+            inputs.forEach(function(input) {
+                 if(input.type !== "submit") {
+                 input.value = "";
+                 }
+            });
+        });
+    </script>
+</body>
+</html>

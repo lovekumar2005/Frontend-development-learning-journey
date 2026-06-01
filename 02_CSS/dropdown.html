@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEXT</title>
+     <style>
+       .outside{
+        position: relative;
+        display: inline-block;
+        background-color: aqua;
+        width: 160px;
+        height: 30px;
+        text-align: center;
+       }
+       .inside {
+        position: absolute;
+        display: none;
+        z-index: 1;
+        width: 160px;
+     
+       }
+      .inside a{
+        text-decoration: none;
+        background-color: beige;
+        padding: 20px;
+        display: block;
+       }
+       .outside:hover .inside{
+        display: block;
+       }
+     </style>
+</head>
+<body>
+    <div class="outside"> Click Me
+        <div class="inside">
+              <a href="#"> Link 1</a>
+              <a href="#"> Link 2</a>
+              <a href="#"> Link 3</a>
+              <a href="#"> Link 4</a>
+              <a href="#"> Link 5</a>
+        </div>
+    </div>
+
+</body>
+</html>

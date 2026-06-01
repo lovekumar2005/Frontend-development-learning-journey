@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .list{
+            text-decoration: line-through;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>apple</li>
+        <li>mango</li>
+        <li>banana</li>
+        <li>onion</li>
+        <li>carrot</li>
+    </ul>
+    <script>
+        let ul = document.querySelector("ul");
+        ul.addEventListener("click", function(dets) {
+        //   dets.target.style.textDecoration = "line-through";  OR......
+            dets.target.classList.toggle("list");
+        }); 
+        // edhr hm ne event listener ul pr add kiya h, toh jab bhi ul ke andar koi bhi element click hoga, toh uska text line-through ho jayega, isko bolte han jb child pe evebtlistener add na o to eventlistener parent ka kam krta h
+    </script>
+</body>
+</html>

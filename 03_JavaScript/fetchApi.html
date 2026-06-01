@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Example</title>
+</head>
+<body>
+    
+    <script>
+
+        fetch('https://randomuser.me/api/')
+           .then((rawdata) => {
+                  return rawdata.json()  // convert raw data to JSON
+            })
+            // .then(rawdata => rawdata.json())   // convert raw data to JSON in one line code
+            .then((data) => {
+                console.log(data); // show the final data
+                console.log("User name:", data.results[0].name.first, data.results[0].name.last);
+            })
+            .catch((error) => {
+                console.log("Error fetching data:", error);
+            });
+
+    </script>
+
+</body>
+</html>

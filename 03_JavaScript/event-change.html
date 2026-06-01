@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="abc">Select the City....</h1>
+    <select>
+        <option selected disabled>Select the city</option>
+        <option value="mithi">Mithi</option>
+        <option value="chelhar">Chelhar</option>
+        <option value="umerkot">Umerkot</option>
+        <option value="hyderabad">Hyderabad</option>
+    </select>
+
+    <script>
+       let sel = document.querySelector("select");
+       let h1 = document.querySelector("#abc");
+       sel.addEventListener("change", function(dets) { // dets is the event object
+           h1.innerHTML = sel.value + " is selected"; //or
+        // h1.textContent = `${dets.target.value} city is selected`;  // dets.target.value gives the value of the selected option
+       });
+    </script>
+</body>
+</html>

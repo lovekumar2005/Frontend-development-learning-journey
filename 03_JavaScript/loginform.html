@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #eef2f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  h2 {
+    text-align: center;
+    color: #333;
+  }
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #3498db;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #2980b9;
+  }
+  #result {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<form id="loginForm">
+  <h2>Login</h2>
+  
+  <label for="username">Username</label>
+  <input type="text" id="username" required>
+  
+  <label for="password">Password</label>
+  <input type="password" id="password" required>
+  
+  <button type="submit">Login</button>
+  
+  <div id="result">Enter your credentials</div>
+</form>
+
+<script>
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+  e.preventDefault(); // Stop page reload
+  
+  let username = document.getElementById('username').value;
+  let password = document.getElementById('password').value;
+  
+  // Example request to a test API
+  fetch('https://jsonplaceholder.typicode.com/posts', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ username: username, password: password })
+  })
+  .then(res => res.json())
+  .then(data => {
+    document.getElementById('result').innerHTML = 
+      `<span style="color:green;">✅ Login request sent!<br>Username: ${username}</span>`;
+    console.log('Server response:', data);
+  })
+  .catch(err => {
+    document.getElementById('result').innerHTML = 
+      `<span style="color:red;">❌ Error: ${err}</span>`;
+  });
+});
+</script>
+
+</body>
+</html>

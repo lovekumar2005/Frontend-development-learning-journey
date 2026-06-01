@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lec-02</title>
+</head>
+<body>
+    <script>
+        // let age = prompt("Enter your age:")  // Prompt use for input data from user.
+
+        // let ageInMonths = age * 12
+        // let ageInDays = age * 365
+        // let ageInHours = age * 365 * 24
+
+        // console.log("Your age in months is: " + ageInMonths)
+        // console.log("Your age in days is: " + ageInDays)
+        // console.log("Your age in hours is: " + ageInHours)
+
+           i1 = -15
+           i2 = 42
+           d1 = 3.5
+           d2 = 20.5
+           t = true
+           f = false
+           x = 5 == 6
+
+          console.log( t && i2 *15 == 7 || 6 * d1 >= d2)
+          console.log( !x || i1 < 0 && (d2-d1) % 4 == 1) 
+
+
+
+        //   let number = prompt("Enter a number:")
+        //   if(number > 0){
+        //       document.write("The number is positive.")
+        //   }
+        //   if(number < 0){
+        //     console.log("The number is negative.")
+        //   } 
+        //   if(number == 0){
+        //     console.log("The number is zero.")
+        //   }
+
+        // let number = prompt("Enter a number:")
+        // if(number % 2 == 0){
+        //     console.log("The number is even.")
+        // }
+        // else{
+        //     console.log("The number is odd.")
+        // }
+
+
+        // let distance = prompt("Enter the distance in kilometers:")
+        // if(distance <= 5){
+        //     console.log("Fare is 100 Rs.")
+        // } 
+        // else{
+        //     console.log( 100 + (distance - 5) * 20)  
+        // }
+
+        let distance = prompt("Enter the distance in kilometers:")
+        if(distance <= 5){
+            console.log("Fare is 100 Rs.")
+        } 
+         else if( distance > 5 && distance <= 15){ 
+            console.log( 100 + (distance - 5) * 20)  
+        }
+        else{
+            console.log(100 + 200 + (distance - 15) * 30)  
+        }
+        
+
+        // write a program to check whether a number is prime or not.
+        let number = prompt("Enter a number:")
+        let isPrime = true
+        for(let i = 2; i < number; i++){
+            if(number % i == 0){
+                isPrime = false
+                break
+            }
+        }
+        if(isPrime){
+            console.log("The number is prime.s")
+        } else {
+            console.log("The number is not prime.")
+        }
+
+    </script>
+</body>
+</html>

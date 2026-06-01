@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <!--Form-->
+
+    <form method="get" action="#">  <!--# means data will come to pur current page-->
+        <button>login</button><br>
+        <label for="abc">Name: </label>
+        <input type="text"  name="full_name" id="abc" placeholder="usename" required><br> <!--name should be different for each input, if name will be same then it will be group and we can select one option like male or female-->
+        <input type="email" name="email" placeholder="email" ><br>
+        <input type="password" name="password" placeholder="password" ><br>
+        <input type="file" name="file"><br>
+        <input type="date" name="date"><br>
+        <input type="time" name="time"><br>
+        <input type="color" name="red" placeholder="red"><br>
+        <input type="image"  placeholder="select image">
+        <label for="number">Enter Phone number</label>
+        <input type="number" placeholder="phone number" id="number">
+       
+        <input type="radio" value="class 11" name="class"> class 11  <br>  <!--radio means we can select only one option-->
+        <input type="radio" value="class 12" name="class"> class 12  <br>
+       
+        <input type="radio"  name="gender" value="male"  id="male" >  
+        <label for="male">male</label><br>    <!--by lebel when we click on male the option will be seleted without clicking on circle -->
+        <input type="radio"  name="gender" value="female" id="female">  <!--id means a number assign to value-->
+        <label for="female">female</label><br>    <!--for used for id to connect with lebel-->
+       
+        <input type="radio"  name="remarks" value="good"  id="" >  
+        <label for="">male</label><br>     <!--here we have to click on circle to select option because lebel is not used-->
+        <input type="radio"  name="remaks" value="bad" id="">  
+        <label for="">female</label><br>  
+       
+        <label for="101">    <!--another way of writing lebel-->
+            <input type="radio" value="18 and >" name="age" id="101">18 and > <br>
+        </label>
+        <label for="102">
+            <input type="radio" value="18 and <" name="age" id="102">18 and < <br>
+        </label>
+       
+        <input type="checkbox" name="HTML" value="HTML" id="HTML">
+        <label for="HTML"> HTML</label> <br>
+       
+        <textarea name="remarks" id="101" placeholder="remaks" rows="7" cols="7"></textarea><br> <!--row and col set size of textarea-->
+        <input type="submit" name="submit"> <br>
+       
+        <select name="city">
+            <option value="Select City"> Select City</option>
+            <option value="Chelhar"> Chelhar</option>
+            <option value="Mithi"> Mithi</option>
+            <option value="Lahore"> Lahore</option>
+            <option value="Hyderabad"> Hyderabad</option>
+        </select> <br>
+
+        <select name="abc" id="city">  <!--another way of writing select-->
+            <label for="city"></label>
+            <option > Select City</option>
+            <option> Chelhar</option>
+            <option > Mithi</option>
+            <option > Lahore</option>
+            <option > Hyderabad</option>
+        </select> <br>
+    </form>
+    <hr>
+    
+    <search>
+        <form>
+          <input name="search" id="search" placeholder="Search Anything">
+        </form>
+      </search> <br>
+
+    
+</body>
+</html>

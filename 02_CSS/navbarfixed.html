@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  margin: 0;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: #333;
+  position: fixed;
+  overflow: auto;
+  top:0;
+}
+li{
+    float: left;
+}
+li a {
+  display: block;
+  color:white;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+li a:hover:not(.active) {
+  background-color: #555;
+  color: white;
+}
+@media (max-width: 600px) {
+  li a {
+    width: 100%;
+  }
+  
+}
+</style>
+</head>
+<body>
+
+<ul>
+  <table>
+    <tr align="center">
+        <img src="../HTML/photos.gpg/WhatsApp Image 2025-03-08 at 19.38.07_6e423927.jpg " width="200px" height="200px" style="border-radius: 50%;" left="20px">
+    </tr>
+  </table>
+  <h1 align="center">LOVE KUMAR</h1>
+  <li><a class="active" href="#home">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
+</ul>
+
+<div style="margin-top:300px;padding:1px 16px;height:1000px; background-color: #04AA6D;" >
+  <h2>Fixed Full-height Side Nav</h2>
+  <h3>Try to scroll this area, and see how the sidenav sticks to the page</h3>
+  <p>Notice that this div element has a left margin of 25%. This is because the side navigation is set to 25% width. If you remove the margin, the sidenav will overlay/sit on top of this div.</p>
+  <p>Also notice that we have set overflow:auto to sidenav. This will add a scrollbar when the sidenav is too long (for example if it has over 50 links inside of it).</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+</div>
+
+</body>
+</html>
+
+

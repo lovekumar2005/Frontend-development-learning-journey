@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Closure Example — Counter & Timer</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;display:flex;gap:24px;align-items:flex-start;padding:40px;background:#f6f8fb}
+    .card{background:white;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(20,30,60,0.08);width:360px}
+    h2{margin:0 0 12px 0;font-size:18px}
+    button{padding:8px 12px;border-radius:8px;border:1px solid #e2e8f0;background:#fff;cursor:pointer}
+    .row{display:flex;gap:8px;align-items:center;margin-top:12px}
+    .value{font-weight:700;font-size:20px;margin-top:8px}
+    small{color:#53607a}
+    pre{background:#f3f6fb;padding:10px;border-radius:8px;overflow:auto}
+  </style>
+</head>
+<body>
+  <section class="card">
+    <h2>Private Counter (Closure)</h2>
+    <p><small>This factory returns two functions that share a private <code>count</code> variable. Those functions "close over" the variable.</small></p>
+    <div class="row">
+      <button id="incBtn">Increment</button>
+      <button id="decBtn">Decrement</button>
+      <button id="getBtn">Show</button>
+    </div>
+    <div class="value" id="counterDisplay">--</div>
+  </section>
+
+  <section class="card">
+    <h2>Timer Using Closure</h2>
+    <p><small>This example shows a countdown timer. The callback keeps access to <code>remaining</code>.</small></p>
+    <div class="row">
+      <input id="secondsInput" type="number" min="1" value="5" style="width:80px;padding:8px;border-radius:6px;border:1px solid #e2e8f0" />
+      <button id="startTimer">Start</button>
+      <button id="stopTimer">Stop</button>
+    </div>
+    <div class="value" id="timerDisplay">--</div>
+  </section>
+
+  <section class="card">
+    <h2>Quick Explanation</h2>
+    <pre>
+// createCounter returns functions that use the 'count' variable
+// Even after createCounter() finishes, those functions remember 'count'
+
+// createTimer returns a function that starts the interval; the callback uses 'remaining'
+    </pre>
+  </section>
+
+  <script>
+    // ---- Private Counter factory (closure) ----
+    function createCounter(initial = 0) {
+      // private variable only accessible to inner functions
+      let count = initial;
+
+      function increment() {
+        count += 1;
+        return count;
+      }
+
+      function decrement() {
+        count -= 1;
+        return count;
+      }
+
+      function get() {
+        return count;
+      }
+
+      // return an object with methods that form a closure over `count`
+      return { increment, decrement, get };
+    }
+
+    const counter = createCounter(0); // counter is a closure
+
+    const incBtn = document.getElementById('incBtn');
+    const decBtn = document.getElementById('decBtn');
+    const getBtn = document.getElementById('getBtn');
+    const display = document.getElementById('counterDisplay');
+
+    incBtn.addEventListener('click', () => { display.textContent = counter.increment(); });
+    decBtn.addEventListener('click', () => { display.textContent = counter.decrement(); });
+    getBtn.addEventListener('click', () => { display.textContent = counter.get(); });
+
+    // show initial value
+    display.textContent = counter.get();
+
+
+    // ---- Timer using closure ----
+    function createCountdownTimer() {
+      let intervalId = null;
+
+      return function start(seconds, onTick, onFinish) {
+        if (intervalId) clearInterval(intervalId);
+
+        let remaining = seconds; // remembered by the interval callback
+
+        onTick(remaining);
+
+        intervalId = setInterval(function() {
+          remaining -= 1; // this callback closes over `remaining`
+          if (remaining >= 0) {
+            onTick(remaining);
+          }
+          if (remaining <= 0) {
+            clearInterval(intervalId);
+            intervalId = null;
+            if (typeof onFinish === 'function') onFinish();
+          }
+        }, 1000);
+
+        // return a stop function that can also clear the interval
+        return function stop() {
+          if (intervalId) {
+            clearInterval(intervalId);
+            intervalId = null;
+          }
+        };
+      };
+    }
+
+    const startTimer = createCountdownTimer(); // startTimer is a closure factory
+    let stopHandle = null;
+
+    const secsInput = document.getElementById('secondsInput');
+    const startBtn = document.getElementById('startTimer');
+    const stopBtn = document.getElementById('stopTimer');
+    const timerDisplay = document.getElementById('timerDisplay');
+
+    startBtn.addEventListener('click', () => {
+      const secs = Math.max(1, parseInt(secsInput.value, 10) || 1);
+
+      // Provide callbacks that update the UI — they will run inside setInterval and use remaining
+      stopHandle = startTimer(secs, (remaining) => {
+        timerDisplay.textContent = remaining + 's';
+      }, () => {
+        timerDisplay.textContent = 'Done';
+      });
+    });
+
+    stopBtn.addEventListener('click', () => {
+      if (typeof stopHandle === 'function') stopHandle();
+      timerDisplay.textContent = '--';
+    });
+
+  </script>
+</body>
+</html>

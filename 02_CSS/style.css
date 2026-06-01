@@ -1,0 +1,28 @@
+*{
+    color: blueviolet;
+}     /*  *{} is Universal Selector which apply on whole document*/
+
+
+h1{
+    color: red;
+}     /*  this is element selector which apply with tags*/
+
+#kumar{
+    color: violet;
+}
+#love{
+    background-color: cadetblue;
+}     /*  this is id selector, # then id name, id should be unique for different elements*/
+
+.class1{
+    color: slategray;
+}     /* this is class, . with class name, class can be same for different ekemnts*/
+
+p.center {
+    text-align: center;
+    color: red;
+  }   /*   this combiner selector, apply on multiple elements*/
+
+
+
+

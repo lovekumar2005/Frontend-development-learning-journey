@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display</title>
+    <style>
+        div{
+           height: 200px;
+           width: 200px; 
+        }
+        #one{
+            background-color: red;
+            height: 500px;
+        }
+        #two{
+            background-color:green;
+        }
+        #three{
+            background-color: blue;
+        }
+        div{
+            margin: 25px;
+            padding: 25px;
+            display: inline;
+        }  /* here all paddind margin height width are not applied */
+        .class{
+            display: inline-block;   
+       } /* here all paddind margin height width are applied */
+    </style>
+</head>
+<body>
+    <div id="one">
+        Box 1
+    </div>
+    <div id="two">
+        Box 2
+    </div>
+    <div id="three">
+        Box 3
+    </div>
+   <br>
+   <br>
+   <br>
+    <div class="class" id="one">
+        Box 1
+    </div>
+    <div class="class" id="two">
+        Box 2
+    </div>
+    <div class="class" id="three">
+        Box 3
+    </div>
+</body>
+</html>

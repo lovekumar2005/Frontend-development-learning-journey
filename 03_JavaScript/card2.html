@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic Card</title>
+  <style>
+    #main {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 30px;
+      align-items: center;
+    }
+    .card {
+      border: 1px solid #ccc;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .profile img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <input type="text" placeholder="Profile pic URL">
+    <input type="text" placeholder="Enter your name">
+    <input type="text" placeholder="Occupation">
+    <input type="text" placeholder="Info..">
+    <input type="submit" value="Create Card">
+  </form>
+
+  <div id="main"></div>
+
+  <script>
+    let form = document.querySelector("form");
+    let inputs = document.querySelectorAll("input");
+    let main = document.querySelector("#main");
+
+    form.addEventListener("submit", function (dets) {
+      dets.preventDefault();
+
+      let card = document.createElement("div");
+      card.classList.add("card");
+
+      let profile = document.createElement("div");
+      profile.classList.add("profile");
+
+      let img = document.createElement("img");
+      img.setAttribute("src", inputs[0].value);
+      profile.appendChild(img);
+
+      let name = document.createElement("h3");
+      name.textContent = inputs[1].value;
+
+      let occupation = document.createElement("h4");
+      occupation.textContent = inputs[2].value;
+
+      let info = document.createElement("p");
+      info.textContent = inputs[3].value;
+
+      card.appendChild(profile);
+      card.appendChild(name);
+      card.appendChild(occupation);
+      card.appendChild(info);
+
+      main.appendChild(card);
+
+      // Optionally clear the form:
+      inputs.forEach(function(input) {
+        if(input.type !== "submit") {
+          input.value = "";
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jquery</title>
+</head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<body>
+    <h1 class="hide">This is heading 1, on click on button it will be hide.</h1>
+    <p id="hide">I am Love Kumar from Sindh.</p>
+    <p id="p2">Lorem, ipsum dolor sit amet conse. Mollitia, ducimus eaque.</p>
+    <p id="p3">one two three</p>
+    <button>Click me.</button>
+
+    <script>
+        $(document).ready(function(){
+             $("button").click(function(){
+             $(".hide").hide();
+             $("#hide").hide();
+            
+             $("#p2").on({
+             mouseenter: function(){
+                 $("#p2").css("background-color", "lightgray");
+             },  
+             mouseleave: function(){
+                 $("#p2").css("background-color", "lightblue");
+             },                                           
+             click: function(){
+                 $("#p2").css("background-color", "yellow");
+             }, 
+             click: function(){
+             $("p3").html("<p>This is new content.<p>"); },
+             });
+             });
+        });
+    </script>
+</body>
+</html>

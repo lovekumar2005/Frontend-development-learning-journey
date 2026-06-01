@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex-02</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        #parent{
+            width: 99%;
+            height: 99vh;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: solid black 2px;
+        }
+        .headnav{
+            width: 96%;
+            height: 100px;
+            background-color: red;
+            border: solid black 2px;
+            margin-top: 20px;
+        }
+        #headnav2{
+            background-color: blue;
+        }
+        #mid{
+          width: 96%;
+          height: 300px;
+          display: flex;
+          flex-direction: row;
+          margin-top: 20px;
+        }
+        #midmid{
+            width: 65%;
+            height: 300px;
+
+            display: flex;
+            flex-direction: column;
+        }
+        .secart1{
+            height: 145px;
+            background-color: yellow;
+            border: solid black 2px;
+        }
+        .secart2{
+            height: 145px;
+            background-color:orange;
+            margin-top: 20px;
+            border: solid black 2px;
+        }
+        #aside{
+            width: 35%;
+            height: 300px;
+            background-color: pink;
+            flex-direction: end;
+            margin-left: 20px;
+            border: solid black 2px;
+        }
+        #footer{
+            width: 96%;
+            height: 100px;
+            background-color: grey;
+            border: solid black 2px;
+            margin-top: 20px;
+            flex-direction: end;
+        } 
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div class="headnav"></div>
+        <div class="headnav" id="headnav2"></div>
+        <div id="mid">
+            <div id="midmid">
+                <div class="secart1"></div>
+                <div class="secart2"></div>
+            </div>
+            <div id="aside"></div>
+        </div>
+        <div id="footer"></div>
+    </div>
+</body>
+</html>

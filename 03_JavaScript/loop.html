@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop-Java</title>
+</head>
+<body>
+    
+    <script>
+         //FOR LOOP
+        console.log("For Loop");
+        let sum = 0;
+        for(let i = 1; i <= 10; i++){   
+            let c = i * 2;
+            sum += i;
+            console.log( i+"*2="+c);   // using + is used to concatenate strings and variables
+        }
+            console.log("Sum of first 10 natural numbers is: " + sum); // using + is used to concatenate strings and variables
+        
+
+
+        //WHILE LOOP
+        console.log("While Loop");
+        let i = 1;
+        while(i <= 10){     
+            console.log(i);
+            i++;
+        } 
+        
+
+         //DO WHILE LOOP
+        console.log("Do While Loop");
+        let j = 1;
+        do{
+            console.log(j); 
+            j++;
+        } while(j <= 10);
+
+
+
+        //FOR OF LOOP
+        console.log("for of loop");
+        //for arrays
+        let arr = [1, 2, 3, 4, 5];
+        for(let val of arr){  
+            console.log("val = " + val);
+        }
+        //for strings
+        let name = "Love Kumar";
+        let size = 0;
+        for(let char of name){  
+            console.log("char = " + char);
+            size++;
+        }
+        console.log("Size of name is: " + size); 
+
+
+
+        //FOR IN LOOP
+        console.log("for in loop");
+        let person = {
+            name: "John",
+            age: 30,
+            city: "New York"
+        };
+        for(let key in person){  
+            console.log("key = " + key + " value : " + person[key]); // key is the property name, person[key] is the value    
+        }
+
+
+
+
+
+        // Fabanocci Sqguence
+
+        // let first = 0; 
+        // let second = 1;
+        // console.log(first);
+        // console.log(second);
+        // for(let i = 1; i <= 10; i++){
+        //     let sum = first + second;
+        //     first = second;
+        //     second = sum;
+        //     console.log(sum);
+        // }
+
+        //Prime number method - 01
+
+        // let num = prompt("Enter a number");
+        // if(num < 0){
+        //     console.log(num + " is not a prime number");
+        // }
+        // else if (num == 2){
+        //     console.log(num + "is a prime number");
+        // }
+        // else{
+        //     for(let i = 2; i < num/2 ; i++){
+        //         if(num % i == 0){
+        //            console.log(num + " is not a prime number");
+        //            System.exit(0);
+        //         }
+        //     }
+        //     console.log(num + " is a prime number");
+        // }   
+        
+        //Prime number method - 02
+
+        // let num = prompt("Enter a number");
+        // let isPrime = true;
+        // if(num < 0){
+        //      isPrime = false;
+        // }
+        // else if (num == 2){
+        //       isPrime = true;
+        // }
+        // else{
+        //     for(let i = 2; i < num/2 ; i++){
+        //         if(num % i == 0){
+        //            isPrime = false;
+        //            break;
+        //         }
+        //     }
+        // }
+        // if(isPrime){
+        //     console.log(num + " is a prime number");
+        // }
+        // else{
+        //     console.log(num + " is not prime number");
+        // }
+        
+    </script>
+</body>
+</html>

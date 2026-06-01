@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form3</title>
+</head>
+<body>
+    <h1 align="center">School Admission Form</h1>
+    <form method="get" action="#">
+    <table align="center" width="60%">
+        <tr>
+             <td ><label for="1st name">Student's Name*</label></td>
+             <td ><input type="text"  name="enter first name" id="1st name" placeholder="first"></td>
+             <td ><input type="text"  name="enterlast name" id="last name" placeholder="last"></td>
+        </tr>
+        <tr>
+             <td ><label for="what class">Class you want to apply for* <br> For Example:Class 2015-2016</label></td>
+             <td colspan="2" ><input size="46%" type="text" name="apply for" id="what class"></td>
+        </tr>
+        <tr>   
+             <td><label  for="birth date">Student's DoB*</label></td>
+             <td colspan="2" ><input  type="date" name="birth date" id="date"></td>
+        </tr>
+        <tr>
+            <td><label for="p 1st name">Parents Name*</label></td>
+            <td><input type="text" name="parent 1st name" id="p 1st name" placeholder="first"></td>
+            <td><input type="text" name="parent last name" id="p last name" placeholder="last"></td>
+        </tr>
+        <tr>
+            <td><label for="street address">Current Address</label></td>
+            <td><input type="text" name="address" id="street address" placeholder="street address"><br></td>
+            <td><input type="text" name="line 2" id="address 2" placeholder="street Address line 2"></td>
+        </tr>
+        <tr>
+            <td><input type="text" name="city" id="city" placeholder="city"><br></td>
+            <td><input type="text" name="region" id="region" placeholder="region"></td>
+         </tr>
+         <tr>  
+            <td ><input type="text" name="zip coe" id="postal" placeholder=" Postal/Zip code"> </td>
+            <td>
+                <select id="country">
+                  <label for="country"></label>
+                  <option>country</option>
+                  <option>Pakistan</option>
+                  <option>India</option>
+                  <option>England</option>
+                  <option>Bangladesh</option>
+                  <option>Srilanka</option>
+                  <option>China</option>
+               </select></td>
+        </tr>
+        <tr>
+          <td><label for="phone number">Phone</label></td>
+          <td><input type="number" name="phone" id="phone number" placeholder="### ### ####"></td> 
+        </tr>
+        <tr>
+            <td><input type="submit"></td>
+        </tr>
+    </table>
+    </form>
+</body>
+</html>

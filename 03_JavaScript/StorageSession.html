@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        sessionStorage.setItem("name", "Love");  // setItem store a string in sessionStorage
+        let namme = sessionStorage.getItem("name");  // getItem retrieves the value associated with the key "name"
+        console.log(namme);
+        sessionStorage.setItem("name", "Kumar");  // setItem update the sessionStorage
+        sessionStorage.removeItem("name");  // removeItem deletes the item with the key "name"
+    </script>
+</body>
+</html>

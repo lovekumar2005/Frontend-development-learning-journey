@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            position: absolute; /* Allows the div to be positioned anywhere on the page */
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+    <script>
+        let div = document.querySelector("div");
+        window.addEventListener("mousemove", function(dets) {
+            // dets is the event object, it has properties like clientX and clientY
+            div.style.left = dets.clientX + "px"; // sets the left position of the div to the mouse's X position
+            div.style.top = dets.clientY + "px"; // sets the top position of the div to the mouse's Y position 
+        });
+        </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="formError.css" />
+</head>
+<body>
+  <form id="form">
+    <input id="email" type="email" placeholder="Enter your email" /><br />
+    <small id="emailError" class="error"></small><br />
+
+    <input id="password" type="password" placeholder="Enter your password" /><br />
+    <small id="passwordError" class="error"></small><br />
+
+    <input type="submit" value="Submit" />
+    <p id="resultMessage"></p>
+  </form>
+
+  <script src="formError.js"></script>
+</body>
+</html>

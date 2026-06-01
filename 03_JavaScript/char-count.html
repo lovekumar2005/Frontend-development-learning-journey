@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="inputText" placeholder="Type something...">
+    <h1>Total Charcter: <span>0</span></h1>
+
+    
+    <script>
+        let input = document.querySelector("#inputText");
+        let span = document.querySelector("span");
+
+        input.addEventListener("input", function() {
+            span.textContent = input.value.length; // Updates the span with the current length of the input value
+        });
+
+    </script>
+</body>
+</html>
+

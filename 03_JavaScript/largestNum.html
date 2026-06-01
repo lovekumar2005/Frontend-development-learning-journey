@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest Number</title>
+</head>
+<body>
+    <script>
+        let arr = [123,456,788,544];
+
+        let largest_number = arr.reduce((prev,curr)=>{
+            return curr > prev? curr:prev;
+        })
+        console.log("Largest Number in array is:",largest_number);
+
+        let smallest_number = arr.reduce((prev,curr)=>{
+        return curr < prev? curr:prev;
+        })
+        console.log("Smallest Number in array is:",smallest_number);
+    </script>
+</body>
+</html>

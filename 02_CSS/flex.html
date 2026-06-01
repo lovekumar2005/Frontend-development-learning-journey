@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexDisplay</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .parent{
+            background-color: #FCAEB0;
+            height:100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center;     
+            text-align: center;
+        }
+        .header{
+            width: 96%;
+            height: 100px;
+            background-color: #62B7B6;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            /* text-align: center; */
+        }
+        .div2{
+            width: 96%;
+            height: 450px;
+            margin-top: 20px;
+            display: flex;
+            /* flex-direction: row; */
+        }
+        .aside{
+            width: 35%;
+            height: 450px ;
+            background-color: #61B6B5;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            /* text-align: center; */
+        }
+        .article{
+            width: 65%;
+            height: 450px ;
+            background-color:#FA7A7B;
+            margin-left: 20px;
+            display: flex;
+            /* flex-direction: row; */
+            align-items: end;
+        }
+        .image{
+            width: 30%;
+            height: 200px;
+            background-color: #D6D5D5;
+            margin-left: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            /* text-align: center; */
+        }
+        .footer{
+            width: 96%;
+            height: 100px;
+            background-color: #62B7B6;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            /* text-align: center; */
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="header">Love</div>
+        <div class="div2" >
+          <div class="aside" >Love</div>
+          <div class="article">
+             <div class="image">Love</div>
+             <div class="image">Love</div>
+             <div class="image">Love</div>
+          </div>
+        </div>
+       <div class="footer">Love</div>
+    </div>
+</body>
+</html>

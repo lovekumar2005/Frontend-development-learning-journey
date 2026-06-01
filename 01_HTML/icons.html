@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ICONS</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">   <!--A favicon is a small image displayed next to the page title in the browser tab -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /> <!--link used for putting icons-->
+</head>
+<body>
+    <table width="100%">
+        <tr>
+            <td > <i class="fa-brands fa-facebook-f"></i></td> <!--fa (Font Awesome Base Class): It tells the browser to use the Font Awesome icon font.fa-facebook(Specific Icon Class) This specifies which icon to display.-->
+            <td > <i class="fa-brands fa-facebook-f fa-3x" ></td> <!--fa-2x for size -->
+            <td> <a href="https://www.facebook.com" target="_blank"> <i class="fa-brands fa-facebook-f"></i> </a></td> <!--icon will be clickable-->
+       </tr>
+    </table>
+
+    <div class="list-group">
+        <a class="list-group-item" href="#"><i class="fa fa-home fa-fw" ></i>&nbsp; Home</a> <!--Use fa-fw to set icons at a fixed width. Great to use when different icon widths throw off alignment. Especially useful in things like nav lists & list groups.-->
+        <a class="list-group-item" href="#"><i class="fa fa-book fa-fw" ></i>&nbsp; Library</a>
+        <a class="list-group-item" href="#"><i class="fa fa-pencil fa-fw" ></i>&nbsp; Applications</a>
+        <a class="list-group-item" href="#"><i class="fa fa-cog fa-fw"></i>&nbsp; Settings</a>
+    </div>
+
+    <ul class="fa-ul"> <!--Use fa-ul and fa-li to easily replace default bullets in unordered lists.-->
+        <li><i class="fa-li fa fa-check-square"></i>List icons</li>
+        <li><i class="fa-li fa fa-check-square"></i>can be used</li>
+        <li><i class="fa-li fa fa-spinner fa-spin"></i>as bullets</li>
+        <li><i class="fa-li fa fa-square"></i>in lists</li>
+    </ul>
+
+     <i class="fa fa-spinner fa-spin fa-3x fa-fw"></i> <!--Use the fa-spin class to get any icon to rotate, and use fa-pulse to have it rotate with 8 steps. Works well with fa-spinner, fa-refresh, and fa-cog.-->
+     <span class="sr-only">Loading...</span>
+
+     <i class="fa fa-circle-o-notch fa-spin fa-3x fa-fw"></i>
+     <span class="sr-only">Loading...</span>
+
+     <i class="fa fa-refresh fa-spin fa-3x fa-fw"></i>
+     <span class="sr-only">Loading...</span>
+
+     <i class="fa fa-cog fa-spin fa-3x fa-fw"></i>
+     <span class="sr-only">Loading...</span>
+
+     <i class="fa fa-spinner fa-pulse fa-3x fa-fw"></i>
+     <span class="sr-only">Loading...</span>
+
+     <i class="fa fa-shield"></i> normal<br>
+
+</body>
+</html>

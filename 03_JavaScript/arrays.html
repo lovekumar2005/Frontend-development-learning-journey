@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    
+    <script>
+        // last value in array:  arr(arr.length-1)
+        let a = [1,2,3,4,5];
+        console.log(a[3]); 
+        console.log("array is:");
+        for(let i = 0; i < a.length; i++){
+            console.log(a[i]);
+        }
+
+        for(let val of a){
+            console.log("Val:"+val);
+        }
+
+        let sum = 0;
+        for(let i = 0; i < a.length; i++){
+            sum = sum + a[i];
+        }
+        let avg = sum / a.length;
+        console.log("Average of array a is:"+avg);
+
+    </script>
+</body>
+</html>

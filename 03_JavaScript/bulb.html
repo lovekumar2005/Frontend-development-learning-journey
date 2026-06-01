@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb_On_Off</title>
+    <style>
+        div{
+            height: 300px;
+            width: 300px;
+            background-color: slategrey;
+            border: 2px solid black;
+            border-radius: 50%;
+        }
+        button{
+            margin-top: 20px;
+            margin-left: 110px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div></div>
+    <button>On</button>
+    
+    <script>
+       let btn = document.querySelector("button");
+       let bulb = document.querySelector("div");
+       let Bulb_On_Off = 0;
+       btn.addEventListener("click",function(){
+        if(Bulb_On_Off == 0){
+            bulb.style.backgroundColor = "yellow";
+            Bulb_On_Off = 1;
+        }
+        else{
+            bulb.style.backgroundColor = "transparent";
+            Bulb_On_Off = 0;
+        }
+       })
+
+    </script>
+</body>
+</html>

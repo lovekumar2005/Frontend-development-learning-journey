@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            width: 500px;
+            height: 500px;
+            position: relative;
+            background-color: silver;
+            
+        }
+        #box1{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            background-color: red;
+            z-index: 2;
+            
+
+        }
+        #box2{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            background-color:green;
+            z-index: 1;
+            right: 0;
+
+        }
+        #box3{
+            width: 250px;
+            height: 100px;
+            position: absolute;
+            background-color:blue;
+            bottom: 0;
+            left: 0;
+        }
+        #box4{
+            width: 250px;
+            height: 100px;
+            position: absolute;
+            background-color:orange;
+            bottom: 0;
+            right: 0;
+            
+        }
+        #box5{
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            background-color:black;
+            bottom: 200px;
+            right: 200px;
+            top: 200px;
+            left:200px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div id="box1"></div>
+        <div id="box2"></div>
+        <div id="box3"></div>
+        <div id="box4"></div>
+        <div id="box5"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map_filter_Reduce</title>
+</head>
+<body>
+    <script>
+        let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        
+        console.log("Original Array:", arr);
+
+        let newarr = arr.map((val)=>{
+            return val * 2;
+        })
+        console.log("New Array after map:", newarr);
+       
+        //FILTERED ARRAY
+        let filteredArr = arr.filter((val)=>{
+            return val > 5;
+        })
+        console.log("Filtered Array (values > 5):", filteredArr);
+
+        //REDUCE ARRAY
+        let sum = arr.reduce((result, currentValue) => {
+            return result + currentValue;
+        }); 
+        console.log("Sum of Array:", sum);
+        
+    </script>
+</body> 
+</html> 

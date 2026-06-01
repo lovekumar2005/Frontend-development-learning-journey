@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Await Example</title>
+</head>
+<body>
+    
+    <script>
+        // Original Promise
+        let promise = new Promise((resolve, reject) => {
+            let success = true;
+            setTimeout(() => {
+                if (success) {
+                    resolve("Data fetched successfully");
+                } else {
+                    reject("Error fetching data");
+                }
+            }, 2000);
+        });
+        // Async/Await version
+        async function fetchData() {
+            try {
+                let result = await promise; // Wait until promise resolves/rejects
+                console.log(result); // If resolved
+            } catch (error) {
+                console.log(error); // If rejected
+            } finally {
+                console.log("Promise finished");
+            }
+        }
+        fetchData(); // Call the async function
+    </script>
+</body>
+</html>

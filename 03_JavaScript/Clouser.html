@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function outerFunction() {
+          let counter = 0;  // This variable is in the outer function's scope
+
+            function innerFunction() {
+             counter++;  // Inner function can still access 'counter'
+             console.log(counter);
+           }
+           return innerFunction;
+        } 
+
+        const myClosure = outerFunction(); 
+        myClosure(); // 1
+        myClosure(); // 2
+        myClosure(); // 3
+
+        const myClosur2 = outerFunction();
+        myClosur2(); // 1
+        myClosur2(); // 2
+        myClosur2(); // 3
+        myClosur2(); // 4       
+    </script>
+</body>
+</html> 

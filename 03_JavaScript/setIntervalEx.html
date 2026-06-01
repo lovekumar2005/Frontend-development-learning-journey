@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:aqua;
+
+        }
+        #countdown-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        #countdown-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+            border-radius: 50%;
+            object-fit: contain;
+        }
+        #countdown-circle h1{
+            font-size: 48px;
+            color: darkblue;
+            font-weight: bold;
+            text-align: center;
+
+        }
+    </style>
+</head>
+<body>
+    <div id="countdown-container">
+        <h1>Countdown Timer</h1>
+        <br><br>
+        <lebel style="font-size: 20px; font-weight: bold;">Enter Time in Seconds:</lebel>
+        <input type="number" id="timeInput" min="1">
+        <br><br>
+        <button style="background-color: brown; color: white; font-size: 20px; font-weight: bold;" id="startButton">Start Countdown</button>
+        <br><br>
+        <div id="countdown-circle">
+            <h1 id="countdown"></h1>
+        </div>
+    </div>
+
+    <script>
+        let timeinput = document.getElementById("timeInput");
+        let countdownElement = document.getElementById("countdown");
+        let startButton = document.getElementById("startButton");
+        
+        startButton.addEventListener("click", function() {
+            let count = parseInt(timeinput.value);  // parse the input value as an integer form string, we get an number as a string
+
+            if (count <= 0) {
+                alert("Please enter a valid number greater than 0.");
+                return;
+            }
+
+            let intervalId = setInterval(function() {
+            if( count >= 1){
+                countdownElement.textContent = count;
+                count--; 
+
+            }
+            else{
+                clearInterval(intervalId);
+                countdownElement.textContent = "Time's up!";
+                countdownElement.style.color = "red";
+            }
+            }, 1000);
+        });
+
+
+    </script>
+</body>
+</html>

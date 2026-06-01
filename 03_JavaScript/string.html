@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String</title>
+</head>
+<body>
+    <script>
+       let str = "Love Kumar Aswani";
+       console.log(str.length);  //str.length also counts spaces
+       console.log(str[7]);
+       
+       console.log("Template literals");
+        let name = "Love";
+        let age = 20;
+        console.log(`My name is ${name} and my age is ${age}`); //Template literals allow embedding expressions inside string literals
+
+
+        console.log("Template literals using objects");
+        let person = {
+            name: "Love",
+            age: 20
+        };
+        console.log(`My name is ${person.name} and my age is ${person.age}`); //Template literals with object properties
+        console.log(`Sum of 2 3 4 is ${2 + 3 + 4}`); //Template literals with expressions");
+    </script>
+</body>
+</html>

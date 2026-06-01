@@ -1,0 +1,24 @@
+a{
+    text-decoration: none;
+    padding-right: 20px;
+}
+#bg-pic{
+     background-image: url('../HTML/photos.gpg/images.jpeg');
+     background-repeat: no-repeat;
+     background-size: cover;
+     
+}
+#color{
+    color: white;
+}
+button{
+    background-color: black;
+    color: white;
+}
+#bold{
+    color: blue;
+    font-weight: bold;
+}
+.space{
+    margin-right: 10px;
+}

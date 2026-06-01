@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="" placeholder="Type something...">
+    <h1>Character left: <span>20</span></h1>
+
+    <script>
+        let input = document.querySelector("input");
+        let span = document.querySelector("span");
+
+        input.addEventListener("input", function() {
+            span.textContent = 20 - input.value.length; // Updates the span with the remaining characters
+            if (span.textContent < 0) {
+                span.style.color = "red"; // Changes text color to red if characters exceed limit
+            }
+            else {
+                span.style.color = "black"; // Resets text color to black if within limit
+            }
+        });
+    </script>
+</body>
+</html>
